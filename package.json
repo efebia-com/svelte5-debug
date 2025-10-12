@@ -1,27 +1,40 @@
 {
-  "name": "testing-stuff",
-  "private": true,
-  "type": "module",
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
-  "scripts": {
-    "prepare": "husky",
-    "dev": "turbo dev",
-    "build": "turbo build",
-    "check-types": "turbo check-types",
-    "dev:native": "turbo -F native dev",
-    "dev:web": "turbo -F web dev"
-  },
-  "dependencies": {},
-  "devDependencies": {
-    "husky": "^9.1.7",
-    "lint-staged": "^16.2.4",
-    "turbo": "^2.5.8"
-  },
-  "lint-staged": {
-    "**/*.{js,mjs,cjs,jsx,ts,mts,cts,tsx,vue,astro,svelte}": ""
-  },
-  "packageManager": "pnpm@10.18.2"
+	"name": "testing-stuff",
+	"private": true,
+	"type": "module",
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
+	"scripts": {
+		"prepare": "husky",
+		"dev": "turbo dev",
+		"build": "turbo build",
+		"check-types": "turbo check-types",
+		"dev:native": "turbo -F native dev",
+		"dev:web": "turbo -F web dev",
+		"lint": "eslint .",
+		"format": "echo prettier"
+	},
+	"devDependencies": {
+		"@eslint/compat": "^1.4.0",
+		"@eslint/js": "^9.36.0",
+		"@eslint/json": "^0.13.2",
+		"@types/node": "^22",
+		"eslint": "^9.36.0",
+		"eslint-plugin-svelte": "^3.12.4",
+		"globals": "^16.4.0",
+		"husky": "^9.1.7",
+		"jiti": "^2.6.1",
+		"lint-staged": "^16.2.4",
+		"turbo": "^2.5.8",
+		"typescript-eslint": "^8.44.1"
+	},
+	"lint-staged": {
+		"**/*.{js,mjs,cjs,jsx,ts,mts,cts,html,tsx,vue,astro,svelte}": [
+			"pnpm lint",
+			"pnpm format"
+		]
+	},
+	"packageManager": "pnpm@10.18.2"
 }

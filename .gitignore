@@ -48,3 +48,8 @@ coverage
 .cache
 tmp
 temp
+
+# Web
+.svelte-kit
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
