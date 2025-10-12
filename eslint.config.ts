@@ -1,5 +1,6 @@
 import { includeIgnoreFile } from '@eslint/compat';
 import js from '@eslint/js';
+import pluginQuery from '@tanstack/eslint-plugin-query';
 import svelte from 'eslint-plugin-svelte';
 import { defineConfig } from 'eslint/config';
 import globals from 'globals';
@@ -13,6 +14,7 @@ export default defineConfig([
 	js.configs.recommended,
 	...ts.configs.recommended,
 	...svelte.configs.recommended,
+	...pluginQuery.configs['flat/recommended'],
 	{
 		languageOptions: {
 			globals: { ...globals.browser, ...globals.node },

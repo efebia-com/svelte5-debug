@@ -1,11 +1,23 @@
 <script lang="ts">
+	import { browser } from '$app/environment';
+	import { QueryClient, QueryClientProvider } from '@tanstack/svelte-query';
 	import '../app.css';
+
+	const queryClient = new QueryClient({
+		defaultOptions: {
+			queries: {
+				enabled: browser,
+			},
+		},
+	});
 
 	let { children } = $props();
 </script>
 
-<div class="grid h-svh grid-rows-[auto_1fr]">
-	<main class="overflow-y-auto">
-		{@render children()}
-	</main>
-</div>
+<QueryClientProvider client={queryClient}>
+	<div class="grid h-svh grid-rows-[auto_1fr]">
+		<main class="overflow-y-auto">
+			{@render children()}
+		</main>
+	</div>
+</QueryClientProvider>
