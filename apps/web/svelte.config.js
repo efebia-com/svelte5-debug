@@ -16,6 +16,14 @@ const config = {
 			'@/*': './path/to/lib/*',
 		},
 	},
+
+	vitePlugin: {
+		inspector: {
+			toggleKeyCombo: 'alt-x',
+			showToggleButton: 'active',
+			toggleButtonPos: 'bottom-right',
+		},
+	},
 };
 
 export default config;
