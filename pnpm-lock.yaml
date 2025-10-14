@@ -57,7 +57,7 @@ importers:
         specifier: ^8.46.1
         version: 8.46.1(eslint@9.37.0(jiti@2.6.1))(typescript@6.0.0-dev.20251014)
 
-  apps/web:
+  apps/fe:
     dependencies:
       '@tanstack/svelte-form':
         specifier: ^1.23.7

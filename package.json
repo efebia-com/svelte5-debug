@@ -11,8 +11,8 @@
 		"dev": "turbo dev",
 		"build": "turbo build",
 		"check-types": "turbo check-types",
-		"dev:native": "turbo -F native dev",
-		"dev:web": "turbo -F web dev",
+		"dev:fe": "turbo -F fe dev",
+		"dev:be": "turbo -F be dev",
 		"lint": "eslint .",
 		"format": "prettier --ignore-path .gitignore"
 	},
