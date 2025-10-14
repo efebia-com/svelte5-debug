@@ -14,7 +14,8 @@
 		"dev:fe": "turbo -F fe dev",
 		"dev:be": "turbo -F be dev",
 		"lint": "eslint .",
-		"format": "prettier --ignore-path .gitignore"
+		"format": "prettier --ignore-path .gitignore",
+		"update-repo": "pnpm dlx taze latest -r -w -i"
 	},
 	"devDependencies": {
 		"@eslint/compat": "^1.4.0",
