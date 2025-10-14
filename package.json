@@ -21,7 +21,7 @@
 		"@eslint/js": "^9.37.0",
 		"@eslint/json": "^0.13.2",
 		"@tanstack/eslint-plugin-query": "^5.91.0",
-		"@types/node": "^22.18.10",
+		"@types/node": "^24.7.2",
 		"eslint": "^9.37.0",
 		"eslint-plugin-svelte": "^3.12.4",
 		"globals": "^16.4.0",
