@@ -22,9 +22,9 @@
 		"@tailwindcss/vite": "^4.1.14",
 		"clsx": "^2.1.1",
 		"dayjs": "^1.11.18",
-		"svelte": "^5.39.12",
+		"svelte": "^5.40.0",
 		"svelte-check": "^4.3.3",
-		"sveltekit-superforms": "^2.27.3",
+		"sveltekit-superforms": "^2.27.4",
 		"tailwind-merge": "^3.3.1",
 		"tailwind-variants": "^3.1.1",
 		"tailwindcss": "^4.1.14",
@@ -35,7 +35,7 @@
 	"dependencies": {
 		"@tanstack/svelte-form": "^1.23.7",
 		"@tanstack/svelte-query": "^6.0.1",
-		"runed": "^0.35.0",
+		"runed": "^0.35.1",
 		"zod": "^4.1.12"
 	}
 }
