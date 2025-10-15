@@ -15,6 +15,7 @@
 		"dev:be": "turbo -F be dev",
 		"lint": "eslint .",
 		"format": "prettier --ignore-path .gitignore",
+		"check-update-repo": "pnpm dlx taze latest -r",
 		"update-repo": "pnpm dlx taze latest -r -w -i"
 	},
 	"devDependencies": {
