@@ -14,6 +14,14 @@ export default defineConfig([
 	js.configs.recommended,
 	...ts.configs.recommended,
 	...svelte.configs.recommended,
+	{
+		languageOptions: {
+			globals: { ...globals.browser, ...globals.node },
+		},
+		rules: {
+			'svelte/no-at-html-tags': 'off',
+		},
+	},
 	...pluginQuery.configs['flat/recommended'],
 	{
 		languageOptions: {
