@@ -17,7 +17,9 @@ const config = {
 			'@/*': './path/to/lib/*',
 		},
 	},
-
+	compilerOptions: {
+		runes: true,
+	},
 	vitePlugin: {
 		inspector: {
 			toggleKeyCombo: 'alt-x',

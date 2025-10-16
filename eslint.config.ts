@@ -20,6 +20,7 @@ export default defineConfig([
 		},
 		rules: {
 			'svelte/no-at-html-tags': 'off',
+			'svelte/no-navigation-without-resolve': 'off',
 		},
 	},
 	...pluginQuery.configs['flat/recommended'],
