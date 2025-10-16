@@ -14,7 +14,7 @@ const config = {
 		adapter: adapter(),
 		alias: {
 			'@/translations/*': './src/paraglide/*',
-			'@/*': './path/to/lib/*',
+			'@/*': './src/*',
 		},
 	},
 	compilerOptions: {

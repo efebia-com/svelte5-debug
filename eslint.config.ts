@@ -45,6 +45,6 @@ export default defineConfig([
 			},
 		},
 	},
-	includeIgnoreFile(gitignorePath, 'Imported .gitignore patters'),
+	includeIgnoreFile(gitignorePath, 'Imported .gitignore patterns'),
 	{ name: 'Shadcn components', ignores: ['apps/fe/src/lib/components/ui'] },
 ]);
