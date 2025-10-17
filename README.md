@@ -19,7 +19,6 @@ First, install the dependencies:
 pnpm install
 ```
 
-
 Then, run the development server:
 
 ```bash
@@ -27,12 +26,6 @@ pnpm dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173) in your browser to see the web application.
-
-
-
-
-
-
 
 ## Project Structure
 

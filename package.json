@@ -16,7 +16,7 @@
 		"lint": "eslint . ",
 		"lint:fe": "eslint ./apps/fe --config ./eslint.config.ts",
 		"lint:be": "eslint ./apps/be --config ./eslint.config.ts",
-		"format": "prettier . --write --ignore-path .gitignore",
+		"format": "prettier --write --ignore-path .gitignore",
 		"format:fe": "prettier ./apps/fe --write --ignore-path .gitignore",
 		"format:be": "prettier ./apps/be --write --ignore-path .gitignore",
 		"check-update-repo": "pnpm dlx taze latest -r",
