@@ -53,4 +53,5 @@ temp
 .svelte-kit
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
-paraglide/*
+paraglide
+./apps/fe/src/paraglide
