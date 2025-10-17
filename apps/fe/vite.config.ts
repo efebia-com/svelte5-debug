@@ -12,7 +12,7 @@ export default defineConfig(({ mode, command }) => {
 			paraglideVitePlugin({
 				project: './project.inlang',
 				outdir: './src/paraglide',
-				strategy: ['cookie', 'baseLocale'],
+				strategy: ['localStorage', 'url', 'preferredLanguage', 'cookie', 'baseLocale'],
 			}),
 			tailwindcss(),
 			sveltekit(),
