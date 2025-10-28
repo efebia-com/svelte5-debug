@@ -4,7 +4,7 @@
 	"version": "0.0.1",
 	"type": "module",
 	"scripts": {
-		"dev": "vite dev --open --host",
+		"dev": "pnpm api:generate && vite dev --open --host",
 		"build:dev": "vite build --mode dev",
 		"build:stag": "vite build --mode stag",
 		"build:prod": "vite build --mode prod",
@@ -12,11 +12,13 @@
 		"test": "vitest run",
 		"test:ui": "vitest --ui",
 		"test:watch": "vitest",
+		"api:generate": "dotenv -e .env -- sh -c 'openapi-typescript \"$PRIVATE_API_DOCS\" -o ./src/lib/schema/openapi-schema.ts'",
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"devDependencies": {
+		"@efebia/fetcher": "^1.4.1",
 		"@inlang/paraglide-js": "2.4.0",
 		"@lucide/svelte": "^0.548.0",
 		"@sveltejs/adapter-auto": "^7.0.0",
@@ -30,7 +32,9 @@
 		"@vitest/ui": "^4.0.4",
 		"clsx": "^2.1.1",
 		"dayjs": "^1.11.18",
+		"dotenv-cli": "^10.0.0",
 		"jsdom": "^27.0.1",
+		"openapi-typescript": "^7.10.1",
 		"svelte": "^5.42.3",
 		"svelte-check": "^4.3.3",
 		"sveltekit-superforms": "^2.28.0",

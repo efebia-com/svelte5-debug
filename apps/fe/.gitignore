@@ -9,6 +9,9 @@ node_modules
 /.svelte-kit
 /build
 
+# Generated
+openapi-schema.ts
+
 # OS
 .DS_Store
 Thumbs.db
