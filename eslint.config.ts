@@ -6,7 +6,7 @@ import { defineConfig } from 'eslint/config';
 import globals from 'globals';
 import { fileURLToPath } from 'node:url';
 import ts from 'typescript-eslint';
-import svelteConfig from './apps/fe/svelte.config.js';
+import svelteConfig from './apps/fe/svelte.config.ts';
 
 const gitignorePath = fileURLToPath(new URL('./.gitignore', import.meta.url));
 
