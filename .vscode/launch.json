@@ -1,0 +1,50 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "Launch server",
+			"request": "launch",
+			"runtimeArgs": ["run-script", "dev"],
+			"runtimeExecutable": "npm",
+			"skipFiles": ["<node_internals>/**"],
+			"type": "node",
+			"console": "integratedTerminal"
+		},
+		{
+			"type": "chrome",
+			"request": "launch",
+			"name": "Launch Chrome",
+			"url": "http://127.0.0.1:5173",
+			"webRoot": "${workspaceFolder}"
+		},
+		{
+			"type": "chrome",
+			"request": "launch",
+			"name": "Launch Brave",
+			"runtimeExecutable": "/usr/bin/brave-browser",
+			"url": "http://localhost:5173",
+			"webRoot": "${workspaceFolder}"
+		},
+		{
+			"type": "msedge",
+			"request": "launch",
+			"name": "Launch Edge",
+			"url": "http://127.0.0.1:5173",
+			"webRoot": "${workspaceFolder}"
+		}
+	],
+	"compounds": [
+		{
+			"name": "Debug-Chrome",
+			"configurations": ["Launch server", "Launch Chrome"]
+		},
+		{
+			"name": "Debug-Edge",
+			"configurations": ["Launch server", "Launch Edge"]
+		},
+		{
+			"name": "Debug-Brave",
+			"configurations": ["Launch server", "Launch Brave"]
+		}
+	]
+}
